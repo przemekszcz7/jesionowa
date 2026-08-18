@@ -1,0 +1,6 @@
+{
+  "name": "Konikowe Ranczo Jesionowa",
+  "description": "Jazda konna, lekcje indywidualne, półkolonie i wycieczki szkolne w Konikowym Ranczo Jesionowa w Pszowie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
